@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+}
+
+th {
+    background: #C62828;
+    color: white;
+}
+
+form {
+    display: inline;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+input[type="text"], select {
+    padding: 6px;
+    margin-right: 8px;
+}
+
+a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #C62828;
+}
